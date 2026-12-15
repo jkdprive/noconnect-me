@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 110" width="360" height="220" fill="none">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7D3A8"/>
+      <stop offset="50%" stop-color="#C8AF7E"/>
+      <stop offset="100%" stop-color="#9A7E4E"/>
+    </linearGradient>
+  </defs>
+  <path d="M22 14 H44 V18 C39 18.5 37 21 37 27 V83 C37 89 39 91.5 44 92 V96 H22 V92 C27 91.5 29 89 29 83 V27 C29 21 27 18.5 22 18 Z" fill="url(#goldGrad)"/>
+  <path d="M35 14 H47 L96 81 V96 H86 L35 26 Z" fill="url(#goldGrad)"/>
+  <path d="M148 34 C143 22 132 15 117 15 C95 15 80 32 80 55 C80 78 95 95 117 95 C132 95 143 88 148 76 L144 74 C138 84 129 90 118 90 C101 90 91 76 91 55 C91 34 101 20 118 20 C129 20 138 26 144 36 Z" fill="url(#goldGrad)"/>
+  <path d="M145 16 H149 V37 H145 Z" fill="url(#goldGrad)"/>
+</svg>
