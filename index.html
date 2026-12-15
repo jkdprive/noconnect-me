@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NO CONNECT ME — Soukromý klub</title>
+  <meta name="description" content="NO CONNECT ME — Soukromý klub. Vlastní svět | Vlastní pravidla | Žádné limity. Pouze pro zasvěcené." />
+  <meta name="theme-color" content="#050505" />
+  <link rel="icon" type="image/svg+xml" href="assets/logo-nc.svg" />
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient side silhouettes -->
+  <div class="silhouette silhouette--left" aria-hidden="true">
+    <img src="assets/silhouette-left.jpg" alt="" />
+  </div>
+  <div class="silhouette silhouette--right" aria-hidden="true">
+    <img src="assets/silhouette-right.jpg" alt="" />
+  </div>
+
+  <div class="page-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="topbar__spacer" aria-hidden="true"></div>
+      <a href="#top" class="topbar__domain" aria-label="noconnect.me domů">noconnect.me</a>
+      <div class="topbar__actions">
+        <button type="button" class="btn-contact" id="openContactBtn" aria-haspopup="dialog" aria-controls="contactModal">
+          KONTAKT
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Hero Section -->
+    <main id="top" class="hero">
+      <!-- Brand Logo Lockup -->
+      <div class="brand">
+        <img src="assets/logo-nc.svg" alt="NC Monogram" class="brand__monogram" />
+        <h1 class="brand__title">NO CONNECT ME</h1>
+        <p class="brand__subtitle">
+          <span class="dot" aria-hidden="true"></span>
+          SOUKROMÝ KLUB
+          <span class="dot" aria-hidden="true"></span>
+        </p>
+      </div>
+
+      <!-- Central Framed Hero Photo -->
+      <figure class="hero-frame">
+        <div class="hero-frame__glow" aria-hidden="true"></div>
+        <div class="hero-frame__inner">
+          <img
+            src="assets/hero-maybach.jpg"
+            alt="No Connect Me — Soukromý klub"
+            class="hero-frame__image"
+          />
+        </div>
+      </figure>
+
+      <!-- Tagline & Contact Row -->
+      <section class="manifesto" aria-label="Manifest klubu">
+        <h2 class="manifesto__headline">
+          VLASTNÍ SVĚT <span class="sep">|</span> VLASTNÍ PRAVIDLA <span class="sep">|</span> ŽÁDNÉ LIMITY
+        </h2>
+        <p class="manifesto__meta">
+          <span>Soukromý klub</span>
+          <span class="bullet" aria-hidden="true">&bull;</span>
+          <span>Pouze pro zasvěcené</span>
+          <span class="bullet" aria-hidden="true">&bull;</span>
+          <a href="mailto:MVP@noconnect.me" class="manifesto__email">MVP@noconnect.me</a>
+        </p>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <a href="#top" class="footer__domain">noconnect.me</a>
+    </footer>
+  </div>
+
+  <!-- Private Contact / Inquiry Modal -->
+  <div class="modal-backdrop" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeContactBtn" aria-label="Zavřít">&times;</button>
+      <img src="assets/logo-nc.svg" alt="" class="modal-logo" aria-hidden="true" />
+      <h3 id="modalTitle" class="modal-title">SOUKROMÝ KONTAKT</h3>
+      <p class="modal-desc">
+        Vstup pouze na pozvání nebo po individuálním prověření.<br />
+        Přímý kontakt: <a href="mailto:MVP@noconnect.me" class="modal-mail-link">MVP@noconnect.me</a>
+      </p>
+
+      <form id="vipForm" class="vip-form" novalidate>
+        <div class="form-group">
+          <label for="senderName">Jméno / Alias</label>
+          <input type="text" id="senderName" name="name" placeholder="Vaše jméno nebo označení" required />
+        </div>
+        <div class="form-group">
+          <label for="senderEmail">E-mail / Kontakt</label>
+          <input type="email" id="senderEmail" name="email" placeholder="vas@email.cz" required />
+        </div>
+        <div class="form-group">
+          <label for="senderMessage">Zpráva / Doporučení</label>
+          <textarea id="senderMessage" name="message" rows="3" placeholder="Uveďte důvod zájmu nebo jméno člena, který vás doporučil..." required></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn-submit">ODESLAT ŽÁDOST</button>
+          <button type="button" class="btn-copy" id="copyEmailBtn">KOPÍROVAT E-MAIL</button>
+        </div>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
