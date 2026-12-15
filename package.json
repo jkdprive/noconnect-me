@@ -1,0 +1,11 @@
+{
+  "name": "noconnect-me",
+  "version": "3.0.0",
+  "private": true,
+  "scripts": { "build": "node tools/build-site.cjs" },
+  "dependencies": {
+    "@fontsource/cinzel": "^5.0.0",
+    "@fontsource/cormorant-garamond": "^5.0.0",
+    "@fontsource/montserrat": "^5.0.0"
+  }
+}
